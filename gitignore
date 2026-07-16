@@ -1,0 +1,27 @@
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ----- Virtual environment -----
+venv/
+env/
+.venv/
+
+# ----- OS junk files -----
+.DS_Store
+Thumbs.db
+
+# ----- Editor settings -----
+.vscode/
+.idea/
+
+# ----- Large dataset files (optional: uncomment if you don't want
+#        to upload the raw Kaggle data to GitHub) -----
+# dataset/train.csv
+# dataset/test.csv
+
+# ----- Generated output (optional: uncomment if you'd rather NOT
+#        track the generated predictions/screenshots in git) -----
+# output_predictions.csv
+# screenshots/*.png
